@@ -9407,6 +9407,12 @@
 		(uuid "cdf2c6c7-aacb-4fae-8cc7-27e722677cf4")
 	)
 	(junction
+		(at 22.86 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ceb23a3d-586c-450e-8cbb-68ae2280e65d")
+	)
+	(junction
 		(at 50.8 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9547,10 +9553,6 @@
 	(no_connect
 		(at 179.07 105.41)
 		(uuid "c63ae868-a7d4-4987-bec3-31c99593bd3f")
-	)
-	(no_connect
-		(at 22.86 158.75)
-		(uuid "cd5ff766-d72b-47b1-8f0f-f9422ecf8984")
 	)
 	(no_connect
 		(at 179.07 128.27)
@@ -10333,6 +10335,16 @@
 			(type default)
 		)
 		(uuid "32a5d4aa-faa1-471a-9d59-7915af87e0f8")
+	)
+	(wire
+		(pts
+			(xy 22.86 163.83) (xy 22.86 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32b1a6ec-ff90-4be5-bf5c-0d1dbc5403d9")
 	)
 	(wire
 		(pts
@@ -11353,6 +11365,16 @@
 			(type default)
 		)
 		(uuid "77e7a1bf-a8e2-420f-a5d8-ab289f51df5d")
+	)
+	(wire
+		(pts
+			(xy 20.32 165.1) (xy 20.32 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "788c40fd-bdd5-4634-8403-e320ddca834d")
 	)
 	(wire
 		(pts
@@ -12786,6 +12808,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 165.1) (xy 20.32 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb645d18-1171-414d-9713-1b8715747098")
+	)
+	(wire
+		(pts
 			(xy 66.04 163.83) (xy 66.04 162.56)
 		)
 		(stroke
@@ -13133,6 +13165,16 @@
 			(type default)
 		)
 		(uuid "e9ed2b01-a830-4dad-b1ac-75a2398d77b8")
+	)
+	(wire
+		(pts
+			(xy 22.86 158.75) (xy 22.86 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea1e20c0-f8b6-40c1-b319-e0c2fa6b78e1")
 	)
 	(wire
 		(pts
@@ -13735,12 +13777,12 @@
 		(uuid "7a42566b-f884-482b-b523-931794e06b85")
 	)
 	(label "BUZZER"
-		(at 248.92 115.57 0)
+		(at 256.54 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "7c3f1d34-cc09-4741-baa8-70219682dacd")
 	)
@@ -27242,6 +27284,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+BATT")
+		(at 20.32 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf0bc0df-bc2a-48ea-9d96-a10710f73a2c")
+		(property "Reference" "#PWR081"
+			(at 20.32 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+?"
+			(at 17.78 162.052 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 20.32 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4144f374-f015-49a1-bad7-cb657ae172ee")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 271.78 76.2 0)
 		(unit 1)
@@ -27985,7 +28104,7 @@
 				)
 			)
 		)
-		(property "Value" "+BATT"
+		(property "Value" "+?"
 			(at 162.306 150.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28888,6 +29007,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 22.86 163.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4bbfda6-a6fd-46d9-a2bc-4affb34cde48")
+		(property "Reference" "#FLG03"
+			(at 24.765 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 27.94 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 22.86 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a81f9ac-a4d1-4a29-b433-0c730f01525f")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 60.96 106.68 0)
 		(mirror y)
@@ -29435,7 +29633,7 @@
 		(dnp no)
 		(uuid "eac8b354-a2c1-4c14-9021-214fab423ca3")
 		(property "Reference" "J1"
-			(at 17.78 162.56 0)
+			(at 17.78 150.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
