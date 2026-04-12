@@ -8981,12 +8981,6 @@
 		(uuid "0d3b0a6a-7410-4cc2-b809-e17e34898384")
 	)
 	(junction
-		(at 78.74 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "141a3f40-e16a-4aac-bc3e-2ed0f4dbc513")
-	)
-	(junction
 		(at 209.55 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8997,6 +8991,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17efa2bf-2dba-4632-8ac2-c3b401ef0c43")
+	)
+	(junction
+		(at 74.93 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b7d9e85-60d2-4787-8de8-3b88e3f0fce0")
 	)
 	(junction
 		(at 142.24 166.37)
@@ -9618,7 +9618,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 162.56) (xy 78.74 163.83)
+			(xy 74.93 162.56) (xy 74.93 163.83)
 		)
 		(stroke
 			(width 0)
@@ -9758,7 +9758,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 153.67) (xy 78.74 154.94)
+			(xy 74.93 153.67) (xy 74.93 154.94)
 		)
 		(stroke
 			(width 0)
@@ -11248,6 +11248,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 152.4) (xy 85.09 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6df39ad4-15d2-4a97-8ae6-1c3c2153ad32")
+	)
+	(wire
+		(pts
 			(xy 24.13 39.37) (xy 33.02 39.37)
 		)
 		(stroke
@@ -11448,16 +11458,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 152.4) (xy 83.82 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ccb3b66-c962-4ed3-9014-8a78eb48bcdf")
-	)
-	(wire
-		(pts
 			(xy 55.88 115.57) (xy 55.88 116.84)
 		)
 		(stroke
@@ -11528,7 +11528,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 153.67) (xy 78.74 153.67)
+			(xy 72.39 153.67) (xy 74.93 153.67)
 		)
 		(stroke
 			(width 0)
@@ -12398,16 +12398,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 153.67) (xy 83.82 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2f32582-ae58-4c79-afb2-030eecfe2365")
-	)
-	(wire
-		(pts
 			(xy 209.55 26.67) (xy 210.82 26.67)
 		)
 		(stroke
@@ -12858,6 +12848,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 153.67) (xy 85.09 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d52f7927-a739-40c8-a1e1-8a1e55cee1db")
+	)
+	(wire
+		(pts
 			(xy 50.8 46.99) (xy 52.07 46.99)
 		)
 		(stroke
@@ -13195,6 +13195,16 @@
 			(type default)
 		)
 		(uuid "ea4e4cf7-ca37-46df-b723-9b8958d725ed")
+	)
+	(wire
+		(pts
+			(xy 74.93 153.67) (xy 76.2 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea662e56-1b84-43e3-8881-d95b743e608c")
 	)
 	(wire
 		(pts
@@ -14237,7 +14247,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 78.74 158.75 0)
+		(at 74.93 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14248,7 +14258,7 @@
 		(fields_autoplaced yes)
 		(uuid "01dd3860-b769-437b-b0f3-4d7f2e0c1f31")
 		(property "Reference" "C5"
-			(at 82.55 157.4799 0)
+			(at 78.74 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14259,7 +14269,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 82.55 160.0199 0)
+			(at 78.74 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14270,7 +14280,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 79.7052 162.56 0)
+			(at 75.8952 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14281,7 +14291,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 158.75 0)
+			(at 74.93 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14292,7 +14302,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 78.74 158.75 0)
+			(at 74.93 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14303,7 +14313,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 78.74 158.75 90)
+			(at 74.93 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14314,7 +14324,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C45783"
-			(at 78.74 158.75 90)
+			(at 74.93 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14325,7 +14335,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 78.74 158.75 90)
+			(at 74.93 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14336,7 +14346,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL21A226MAQNNNE"
-			(at 78.74 158.75 90)
+			(at 74.93 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19248,84 +19258,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 83.82 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4cd5b6d7-0ae3-4bf1-a646-a66e028d3c84")
-		(property "Reference" "#PWR024"
-			(at 83.82 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 83.82 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 83.82 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6111561b-443f-4b36-ae2a-836d8a0a9b7a")
-		)
-		(instances
-			(project "cnfx-dev-esp32s3-1"
-				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Jumper:Jumper_2_Open")
 		(at 148.59 134.62 0)
 		(unit 1)
@@ -24079,7 +24011,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 163.83 0)
+		(at 74.93 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24090,7 +24022,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ca9bbb1-3fb7-433c-91b1-8c73f1b6ba7e")
 		(property "Reference" "#PWR023"
-			(at 78.74 170.18 0)
+			(at 74.93 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24101,7 +24033,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 168.91 0)
+			(at 74.93 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24112,7 +24044,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 163.83 0)
+			(at 74.93 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24123,7 +24055,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 163.83 0)
+			(at 74.93 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24134,7 +24066,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 163.83 0)
+			(at 74.93 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25713,6 +25645,84 @@
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 85.09 152.4 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aef6bb71-2436-426e-b7b1-17c098b63661")
+		(property "Reference" "#PWR024"
+			(at 85.09 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V_MCU"
+			(at 82.804 147.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 85.09 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f01b4fc-feb5-4f9b-bb7f-441d3a4d458e")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -30311,6 +30321,131 @@
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 80.01 153.67 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fbeea05a-9ef3-4b67-9a74-d588ddc6be75")
+		(property "Reference" "D9"
+			(at 80.264 151.384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 80.3275 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 80.01 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 80.01 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microdiode Semiconductor (MDD)"
+			(at 80.01 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "SS54"
+			(at 80.01 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 80.01 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C22452"
+			(at 80.01 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a7e97774-440f-4978-a8df-fa3adcb4eadb")
+		)
+		(pin "1"
+			(uuid "2e6f0963-cef4-463c-ac28-b2fb9a92481c")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "D9")
 					(unit 1)
 				)
 			)
