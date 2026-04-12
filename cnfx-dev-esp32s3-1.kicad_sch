@@ -14388,7 +14388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02704ace-e911-4756-92e9-0db9531ac683")
-		(property "Reference" "C28"
+		(property "Reference" "C17"
 			(at 197.866 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14496,7 +14496,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C28")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -14514,7 +14514,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02e8fdd4-84d6-4120-831c-8129b9e0faf4")
-		(property "Reference" "C23"
+		(property "Reference" "C13"
 			(at 169.672 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14622,7 +14622,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C23")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -14639,7 +14639,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "05113b9b-17da-4df1-bc83-741e17229d4f")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR049"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -14700,7 +14700,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR056")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -14842,7 +14842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07e96251-f9f3-4b1a-9acc-36c0c37f35b4")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR08"
 			(at 38.1 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -14902,7 +14902,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR013")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -14919,7 +14919,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "091d933d-90d3-432f-aebb-b9a782e481ea")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR042"
 			(at 140.97 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -14980,7 +14980,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR050")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -14997,7 +14997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ba16ea8-e8b7-4dd5-8422-586ddc119078")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR053"
 			(at 194.31 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -15059,7 +15059,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR061")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -15077,7 +15077,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c324bb6-f968-49a9-a522-e6b55562e6d8")
-		(property "Reference" "R1"
+		(property "Reference" "R3"
 			(at 51.054 71.374 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15185,7 +15185,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -15202,7 +15202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0de26459-8682-45e0-9ec5-e78880c6ca66")
-		(property "Reference" "D7"
+		(property "Reference" "D3"
 			(at 62.738 187.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15321,7 +15321,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D7")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -15339,7 +15339,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0eae3f5b-f416-4835-bc8b-a8970e322753")
-		(property "Reference" "R2"
+		(property "Reference" "R4"
 			(at 49.53 183.896 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15447,7 +15447,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R2")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -15464,7 +15464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1082f5e8-96d8-4cdf-8d6c-0efc1ae50959")
-		(property "Reference" "SW1"
+		(property "Reference" "SW8"
 			(at 119.38 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15589,7 +15589,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "SW1")
+					(reference "SW8")
 					(unit 1)
 				)
 			)
@@ -15607,7 +15607,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1123ef75-2954-4590-879a-1e26fd993cf6")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR09"
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -15668,7 +15668,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR025")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -15685,7 +15685,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "139806b4-daf3-4324-9ab6-4ed59e707a20")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR051"
 			(at 172.72 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15745,7 +15745,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR058")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -15763,7 +15763,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15252c28-1575-42d7-a146-917d2340b678")
-		(property "Reference" "C24"
+		(property "Reference" "C14"
 			(at 163.068 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15871,7 +15871,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C24")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -15888,7 +15888,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15a21c5e-cbce-42e2-a915-2c861d41c17e")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR052"
 			(at 172.72 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -15950,7 +15950,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR059")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -15967,7 +15967,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a2712af-9068-433d-8520-902908b11361")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR041"
 			(at 139.7 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -16028,7 +16028,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR048")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -16046,7 +16046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a5b05e0-afdb-4fbd-90f9-2ff9be2230f6")
-		(property "Reference" "J8"
+		(property "Reference" "J5"
 			(at 45.72 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16134,7 +16134,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "J8")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -16151,7 +16151,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bf47e74-4d40-4c05-bd36-7e423ca2fb89")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR040"
 			(at 121.92 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -16211,7 +16211,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR075")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -16228,7 +16228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "214ce9da-2660-493c-984e-e16c3c8d3bfd")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR04"
 			(at 26.67 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16288,7 +16288,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR06")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -16306,7 +16306,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "222fd433-3641-4c09-b4fe-ddfa24f14953")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR061"
 			(at 248.92 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -16367,7 +16367,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR036")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -16385,7 +16385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2499006d-f189-40a3-ac93-20a38846a49a")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG03"
 			(at 27.305 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16446,7 +16446,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#FLG02")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -16463,7 +16463,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26998a6b-a29e-437c-b94e-f8a8b5fa2e07")
-		(property "Reference" "R27"
+		(property "Reference" "R14"
 			(at 158.75 65.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16569,7 +16569,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R27")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -16586,7 +16586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27286d7a-cc99-4089-8239-4b5d0a6c91e2")
-		(property "Reference" "J5"
+		(property "Reference" "J8"
 			(at 57.912 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16650,7 +16650,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "J5")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -16668,7 +16668,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29713441-e21e-4120-bec0-962ef6819e05")
-		(property "Reference" "L6"
+		(property "Reference" "L5"
 			(at 191.77 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16774,7 +16774,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "L6")
+					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -16792,7 +16792,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b73a00b-365a-4e52-ae80-0f176c9f9d4b")
-		(property "Reference" "SW9"
+		(property "Reference" "SW6"
 			(at 99.568 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16899,7 +16899,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "SW9")
+					(reference "SW6")
 					(unit 1)
 				)
 			)
@@ -16916,7 +16916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bee41be-e24b-423d-b8a0-b12b254b7ca5")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR039"
 			(at 116.84 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16976,7 +16976,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR074")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -17242,7 +17242,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d409890-7880-4a05-ae6f-7be6924bfc8a")
-		(property "Reference" "R33"
+		(property "Reference" "R19"
 			(at 257.81 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17348,7 +17348,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R33")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -17366,7 +17366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e056418-97b4-49a5-991b-42c70049e983")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR02"
 			(at 25.4 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -17427,7 +17427,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR05")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -17734,7 +17734,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f988359-2f25-4bd7-804b-11706e5c28c2")
-		(property "Reference" "SW4"
+		(property "Reference" "SW3"
 			(at 98.806 164.846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17841,7 +17841,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "SW4")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -17858,7 +17858,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35258fe1-f59b-40f8-b96c-203acfeaf8e2")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR032"
 			(at 95.25 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -17918,7 +17918,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR026")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -17935,7 +17935,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "352aa786-f145-40b3-840d-b8d59d233495")
-		(property "Reference" "L4"
+		(property "Reference" "L3"
 			(at 141.732 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18000,7 +18000,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "L4")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -18017,7 +18017,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39f20c42-8aaa-4742-a186-a59a15d446d1")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR031"
 			(at 95.25 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -18078,7 +18078,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR033")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -18243,7 +18243,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b449c62-0375-40a5-a9f1-6e639feae53d")
-		(property "Reference" "C29"
+		(property "Reference" "C18"
 			(at 200.66 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18351,7 +18351,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C29")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -18368,7 +18368,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b88b5ae-464f-4dd9-888e-0e0370a9f482")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR034"
 			(at 100.33 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18429,7 +18429,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR035")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -18447,7 +18447,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ef6cb2b-c0fb-472f-9c35-b661fca60b40")
-		(property "Reference" "C22"
+		(property "Reference" "C12"
 			(at 156.972 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18555,7 +18555,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C22")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -18700,7 +18700,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42af2428-597a-408d-9cee-9dc2368af43a")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR06"
 			(at 29.21 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -18761,7 +18761,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR010")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -18778,7 +18778,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4558fcd8-6310-425e-911c-e596ea6d941c")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR028"
 			(at 88.9 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -18839,7 +18839,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR04")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -18857,7 +18857,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45b4a37b-4ebe-4bbc-ba9c-1f7d5b3ebb1f")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR010"
 			(at 45.72 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -18919,7 +18919,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR09")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -18936,7 +18936,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "499b0932-aa34-45a1-93cd-e3bfb39ab407")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR035"
 			(at 100.33 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -18996,7 +18996,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR072")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -19014,7 +19014,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a6bf99a-f649-4ac5-962a-beb6136db87f")
-		(property "Reference" "J7"
+		(property "Reference" "J9"
 			(at 71.12 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19131,7 +19131,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "J7")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -19149,7 +19149,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bb62b06-f0fd-4c1d-8f3f-49363d2cdafd")
-		(property "Reference" "C26"
+		(property "Reference" "C11"
 			(at 129.54 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19257,7 +19257,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C26")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -19479,7 +19479,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "547157ee-6430-4538-9435-aba2b6f59c02")
-		(property "Reference" "D1"
+		(property "Reference" "D7"
 			(at 92.964 123.952 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19594,7 +19594,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D1")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -19693,7 +19693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "570b87a6-17ad-40d3-ac76-184607d4f504")
-		(property "Reference" "D6"
+		(property "Reference" "D5"
 			(at 63.246 129.286 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19802,7 +19802,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D6")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -19820,7 +19820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58c86842-540f-485f-b890-7db13cab790a")
-		(property "Reference" "R35"
+		(property "Reference" "R12"
 			(at 156.21 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19926,7 +19926,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R35")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -19943,7 +19943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5af20038-b656-4600-983a-f57a36f3f4e4")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 41.656 136.144 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20091,7 +20091,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -20188,7 +20188,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b6f5c2f-f15b-4a6f-b53d-e223dd67e242")
-		(property "Reference" "D15"
+		(property "Reference" "D9"
 			(at 153.67 179.0699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20318,7 +20318,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D15")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -20335,7 +20335,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c239a51-b385-4f0b-b3c0-fbd76dd4716e")
-		(property "Reference" "R8"
+		(property "Reference" "R15"
 			(at 250.698 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20443,7 +20443,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R8")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -20461,7 +20461,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d5a44db-8189-4109-ad8a-b78d64b61e2e")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR05"
 			(at 27.94 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -20522,7 +20522,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR07")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -20539,7 +20539,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64d1fe45-016a-4e19-af90-54e8ea3fee78")
-		(property "Reference" "TP6"
+		(property "Reference" "TP4"
 			(at 112.776 90.678 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20601,7 +20601,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "TP6")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -20618,7 +20618,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65941695-09b3-49b7-b9e0-49500297bb22")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR057"
 			(at 224.79 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -20680,7 +20680,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR066")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -20697,7 +20697,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "664576e1-3fc2-4d51-94dd-8263d9e37625")
-		(property "Reference" "SW2"
+		(property "Reference" "SW5"
 			(at 98.806 175.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20804,7 +20804,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "SW2")
+					(reference "SW5")
 					(unit 1)
 				)
 			)
@@ -20821,7 +20821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6834c90b-4cbb-4517-8c1a-fa370242bce8")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR058"
 			(at 224.79 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -20883,7 +20883,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR067")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -21024,7 +21024,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ae2f107-291a-4c7c-8478-568ecac66b64")
-		(property "Reference" "C31"
+		(property "Reference" "C20"
 			(at 222.25 35.052 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21132,7 +21132,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C31")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -21150,7 +21150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d43f00b-6a43-453e-815b-6ca74b1d8442")
-		(property "Reference" "R31"
+		(property "Reference" "R17"
 			(at 252.73 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21256,7 +21256,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R31")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -21274,7 +21274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "711342e1-875d-4da8-a014-ec8125fbd25e")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR015"
 			(at 55.88 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -21335,7 +21335,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR016")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -21353,7 +21353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7651d2b0-b40b-44eb-8d83-544380da952f")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR017"
 			(at 60.96 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -21414,7 +21414,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR018")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -21431,7 +21431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7843a1ec-397b-4f4b-863b-b9f1815c2e17")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR054"
 			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -21491,7 +21491,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR063")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -21635,7 +21635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "797ef7ee-18cf-4e85-b99b-f85a9a368594")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR014"
 			(at 54.61 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -21696,7 +21696,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR017")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -21713,7 +21713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7abb0bc1-f594-4b6f-955c-e17dcbf58071")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR018"
 			(at 63.5 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -21773,7 +21773,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR080")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -21791,7 +21791,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7be6f2c4-138c-4b99-8310-d96cd59ba013")
-		(property "Reference" "D16"
+		(property "Reference" "D8"
 			(at 153.67 160.0199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21921,7 +21921,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D16")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -21938,7 +21938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c094eb5-3415-4631-a902-9348017ad481")
-		(property "Reference" "J4"
+		(property "Reference" "J10"
 			(at 264.414 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22007,7 +22007,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "J4")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -22025,7 +22025,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e70721c-5549-4455-9847-e3bf96d2c9b6")
-		(property "Reference" "C33"
+		(property "Reference" "C21"
 			(at 236.22 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22133,7 +22133,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C33")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -22151,7 +22151,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "807cc99f-68ca-40e9-986e-809f98f1eda4")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR025"
 			(at 81.28 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -22211,7 +22211,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR068")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -22228,7 +22228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "819e6384-9fdb-4813-9113-e42de2fc8375")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR030"
 			(at 90.17 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22289,7 +22289,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR029")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -22306,7 +22306,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8710f5b3-dff0-4e2d-8b32-2c2fa8452c11")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 69.85 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -22366,7 +22366,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -22383,7 +22383,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "885922fe-0b25-4241-8f0c-acedd0b2eed8")
-		(property "Reference" "C18"
+		(property "Reference" "C7"
 			(at 87.376 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22491,7 +22491,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C18")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -22508,7 +22508,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88c99ac2-2261-4ff2-bec9-bd55831bf152")
-		(property "Reference" "R30"
+		(property "Reference" "R16"
 			(at 252.222 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22616,7 +22616,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R30")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -22633,7 +22633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88e5467a-3af3-4313-a69e-1e9aea3003dc")
-		(property "Reference" "L2"
+		(property "Reference" "L1"
 			(at 84.836 65.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22739,7 +22739,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "L2")
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -22757,7 +22757,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b9fc437-d10d-426c-bb30-33529a8ddd16")
-		(property "Reference" "R4"
+		(property "Reference" "R2"
 			(at 45.72 116.586 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22863,7 +22863,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R4")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -22880,7 +22880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d8c24d9-67e1-4571-85b5-86b5d66e2def")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR045"
 			(at 148.59 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22940,7 +22940,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR051")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -23038,7 +23038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ee396f9-3ddc-4683-9145-04ae35116792")
-		(property "Reference" "R32"
+		(property "Reference" "R18"
 			(at 257.81 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23144,7 +23144,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R32")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -23162,7 +23162,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f1e8db4-1cb7-4215-8dd8-fcb46e65e12c")
-		(property "Reference" "R3"
+		(property "Reference" "R1"
 			(at 45.72 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23268,7 +23268,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R3")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -23285,7 +23285,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9127af88-85bb-49a4-9652-4287d416fb01")
-		(property "Reference" "C19"
+		(property "Reference" "C8"
 			(at 102.362 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23393,7 +23393,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C19")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -23411,7 +23411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94092cbf-c8f4-4b27-93ef-1973796d5f20")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR019"
 			(at 66.04 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -23472,7 +23472,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR021")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -23490,7 +23490,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94d2658c-9616-402d-b7ce-58c504b3b6d2")
-		(property "Reference" "SW6"
+		(property "Reference" "SW1"
 			(at 109.22 155.956 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23600,7 +23600,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "SW6")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -23618,7 +23618,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "958e7809-a265-4928-95f0-57bf8182425c")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR07"
 			(at 34.29 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -23679,7 +23679,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR012")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -23696,7 +23696,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95c855db-6701-49be-9ac1-7ce347ed52fe")
-		(property "Reference" "C30"
+		(property "Reference" "C19"
 			(at 219.71 22.352 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23804,7 +23804,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C30")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -23822,7 +23822,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99fea91f-91bd-4ac7-b28c-8e9cb926ccdf")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR012"
 			(at 46.99 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -23883,7 +23883,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR014")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -23901,7 +23901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a6b08ac-7e33-4e97-b3d1-8cfeca39498b")
-		(property "Reference" "C34"
+		(property "Reference" "C9"
 			(at 120.65 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24009,7 +24009,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C34")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -24027,7 +24027,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ca9bbb1-3fb7-433c-91b1-8c73f1b6ba7e")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR022"
 			(at 74.93 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -24088,7 +24088,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR023")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -24105,7 +24105,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d54777c-4275-4823-97ff-05ce1d9c78c9")
-		(property "Reference" "TP2"
+		(property "Reference" "TP3"
 			(at 111.252 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24167,7 +24167,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "TP2")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -24184,7 +24184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9dfeca1e-8bfb-4058-b994-a127183ca1db")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR055"
 			(at 212.09 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -24244,7 +24244,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR064")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -24262,7 +24262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0594d72-b7fc-45de-a6ae-cdb405b5f31b")
-		(property "Reference" "L3"
+		(property "Reference" "L2"
 			(at 140.97 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24370,7 +24370,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "L3")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -24387,7 +24387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a30c0d53-6538-4095-96aa-fc03d846eee2")
-		(property "Reference" "D4"
+		(property "Reference" "D2"
 			(at 58.166 111.506 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24496,7 +24496,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D4")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -24514,7 +24514,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a38cac1e-57c5-4745-8f3f-33dadce021dd")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR038"
 			(at 110.49 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -24575,7 +24575,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR040")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -24593,7 +24593,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4029dee-68a1-46b4-921e-b5c65995bde0")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR037"
 			(at 110.49 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -24654,7 +24654,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR043")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -24671,7 +24671,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a57f5870-e5ff-4bde-9b72-a9b6c74df498")
-		(property "Reference" "R34"
+		(property "Reference" "R9"
 			(at 144.526 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24779,7 +24779,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R34")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -25019,7 +25019,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9a67091-389e-4703-ab32-a3743158b617")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR060"
 			(at 232.41 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -25081,7 +25081,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR071")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -25098,7 +25098,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aab79825-7c22-40d6-806d-e00542461319")
-		(property "Reference" "R28"
+		(property "Reference" "R10"
 			(at 144.526 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25206,7 +25206,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R28")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -25224,7 +25224,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abd1ff59-282c-4db3-8720-1ece19f26f88")
-		(property "Reference" "C35"
+		(property "Reference" "C10"
 			(at 129.54 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25332,7 +25332,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C35")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -25350,7 +25350,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac879f3e-e1be-4cb2-910f-0d277d7bdd92")
-		(property "Reference" "J3"
+		(property "Reference" "J7"
 			(at 62.484 67.818 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25414,7 +25414,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "J3")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -25431,7 +25431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "acd09446-393a-4656-8a6e-98ce68bd328f")
-		(property "Reference" "TP5"
+		(property "Reference" "TP6"
 			(at 144.018 169.926 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25493,7 +25493,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "TP5")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -25510,7 +25510,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adeed2ff-4a81-4793-a836-02fe91e2f191")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR062"
 			(at 256.54 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -25571,7 +25571,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR073")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -25589,7 +25589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae9a91d3-fd19-4606-b99a-3bb5e4921ea2")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR033"
 			(at 95.25 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -25650,7 +25650,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR039")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -25668,7 +25668,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aef6bb71-2436-426e-b7b1-17c098b63661")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR027"
 			(at 85.09 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -25728,7 +25728,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR024")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -25746,7 +25746,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af1e478a-49f8-44f6-b29e-037a35f9c3d8")
-		(property "Reference" "J9"
+		(property "Reference" "J2"
 			(at 19.812 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25835,7 +25835,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "J9")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -25960,7 +25960,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b01874a8-f150-4448-a8eb-8be1efd88cbf")
-		(property "Reference" "L5"
+		(property "Reference" "L4"
 			(at 160.02 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26066,7 +26066,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "L5")
+					(reference "L4")
 					(unit 1)
 				)
 			)
@@ -26084,7 +26084,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1794fa0-5449-4894-9eb0-ed4274d55f42")
-		(property "Reference" "SW10"
+		(property "Reference" "SW7"
 			(at 99.568 185.166 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26191,7 +26191,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "SW10")
+					(reference "SW7")
 					(unit 1)
 				)
 			)
@@ -26209,7 +26209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1dd5c2c-1149-45f2-83c8-57b12ff4555f")
-		(property "Reference" "R29"
+		(property "Reference" "R13"
 			(at 154.94 170.688 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26315,7 +26315,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R29")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -26332,7 +26332,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b25cbd25-3718-4d10-889c-465ccc39d916")
-		(property "Reference" "TP7"
+		(property "Reference" "TP5"
 			(at 144.018 150.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26394,7 +26394,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "TP7")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -26411,7 +26411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b56f2f94-5143-4914-bc15-32ff9fbc5b92")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR048"
 			(at 161.29 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -26471,7 +26471,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR08")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -26488,7 +26488,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b68a08a2-6de6-4a11-be21-0d5128b5195c")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR026"
 			(at 83.82 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -26548,7 +26548,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR069")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -26565,7 +26565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6ca93aa-24e4-45d8-bf33-f64805a823ef")
-		(property "Reference" "SW5"
+		(property "Reference" "SW2"
 			(at 98.806 159.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26672,7 +26672,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "SW5")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -26768,7 +26768,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7d4e278-7979-4a9a-9519-87c0d8351aac")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR044"
 			(at 142.24 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -26829,7 +26829,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR060")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -26847,7 +26847,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7e0217a-1778-4fc6-ba5b-cd80113504b5")
-		(property "Reference" "#FLG09"
+		(property "Reference" "#FLG04"
 			(at 66.04 108.585 0)
 			(hide yes)
 			(show_name no)
@@ -26908,7 +26908,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#FLG09")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -26926,7 +26926,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7f422bb-afa3-45b4-accb-d4640ba1fef4")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR059"
 			(at 232.41 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -26986,7 +26986,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR070")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -27003,7 +27003,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bcd7f2c6-76e2-4113-91a1-a7915a008f66")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR046"
 			(at 153.67 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -27064,7 +27064,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR053")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -27081,7 +27081,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bcde5abb-e82e-4025-9324-1ceea1d309bc")
-		(property "Reference" "R21"
+		(property "Reference" "R8"
 			(at 97.79 42.926 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27187,7 +27187,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R21")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -27204,7 +27204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be8002e1-28bc-4027-8e62-52ec25a728cc")
-		(property "Reference" "J10"
+		(property "Reference" "J4"
 			(at 36.83 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27293,7 +27293,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "J10")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -27310,7 +27310,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf0bc0df-bc2a-48ea-9d96-a10710f73a2c")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR01"
 			(at 20.32 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -27370,7 +27370,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR081")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -27387,7 +27387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1c3cda2-52c8-4a3c-9973-ee04b2705714")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR064"
 			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -27447,7 +27447,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR077")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -27593,7 +27593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6f48d25-6776-446a-ab85-8c342fc43ab1")
-		(property "Reference" "SW3"
+		(property "Reference" "SW4"
 			(at 98.806 169.926 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27700,7 +27700,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "SW3")
+					(reference "SW4")
 					(unit 1)
 				)
 			)
@@ -27717,7 +27717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c86989ea-9817-4f5f-b3f9-10e521435638")
-		(property "Reference" "R24"
+		(property "Reference" "R11"
 			(at 146.05 53.086 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27823,7 +27823,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "R24")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -27840,7 +27840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9ec4da5-4029-4473-a138-9a8f83e3d688")
-		(property "Reference" "U5"
+		(property "Reference" "U3"
 			(at 104.394 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27956,7 +27956,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "U5")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -27973,7 +27973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce5437b9-2cb1-422a-91f3-ba993b21124a")
-		(property "Reference" "D8"
+		(property "Reference" "D10"
 			(at 249.428 145.034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28092,7 +28092,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D8")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -28109,7 +28109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d033eb70-79a3-4820-8b6f-a68d0d88f754")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR047"
 			(at 161.29 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -28169,7 +28169,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR079")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -28186,7 +28186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0b12375-79e6-4bad-9694-af0cc577bab5")
-		(property "Reference" "TP3"
+		(property "Reference" "TP2"
 			(at 70.104 148.336 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28292,7 +28292,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "TP3")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -28310,7 +28310,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1ab6114-ed70-4744-b36f-727f69bd4b52")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR024"
 			(at 78.74 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -28370,7 +28370,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR01")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -28388,7 +28388,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4ce9e60-be1e-47bd-9b5c-d96dd70327e5")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR043"
 			(at 142.24 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -28449,7 +28449,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR078")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -28467,7 +28467,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d62247ae-24ac-4bf5-a1c8-ef31fb0bdce1")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR063"
 			(at 267.97 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -28527,7 +28527,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR076")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -28545,7 +28545,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db96b476-0dcb-4193-abd4-af998aef6bf2")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 24.13 151.765 0)
 			(hide yes)
 			(show_name no)
@@ -28606,7 +28606,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -28623,7 +28623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddf0650c-ab1f-4cd6-a6ea-2c5115866635")
-		(property "Reference" "C25"
+		(property "Reference" "C15"
 			(at 176.276 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28731,7 +28731,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C25")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -28749,7 +28749,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dec67d83-e16e-484d-9de1-e172a01dd83a")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR050"
 			(at 166.37 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -28810,7 +28810,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR057")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -28828,7 +28828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e211234f-728e-49a8-99a3-a160ad3a5c95")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR023"
 			(at 78.74 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -28889,7 +28889,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR041")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -29034,7 +29034,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4bbfda6-a6fd-46d9-a2bc-4affb34cde48")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG01"
 			(at 24.765 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -29095,7 +29095,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#FLG03")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -29113,7 +29113,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6188822-ad10-4160-8a40-fb958562ffd6")
-		(property "Reference" "D5"
+		(property "Reference" "D4"
 			(at 61.214 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29220,7 +29220,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D5")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -29237,7 +29237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7256c89-ea51-44f1-9817-fb5e5e4d8c57")
-		(property "Reference" "Q3"
+		(property "Reference" "Q1"
 			(at 112.268 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29349,7 +29349,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "Q3")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -29366,7 +29366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7a179bf-e815-47c4-80c8-d012cb1daf7e")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR029"
 			(at 90.17 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -29427,7 +29427,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR032")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -29444,7 +29444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9b667c5-b7dc-4254-9faa-0ff0f9be2c09")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR036"
 			(at 110.49 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -29504,7 +29504,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR042")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -29522,7 +29522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9c31efb-d892-4132-8fd7-30cd72c3fecc")
-		(property "Reference" "C32"
+		(property "Reference" "C6"
 			(at 80.01 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29630,7 +29630,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C32")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -29733,7 +29733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb5f5590-6da5-49ab-965a-74d33d891ffb")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR013"
 			(at 52.07 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -29794,7 +29794,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR015")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -29891,7 +29891,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8136f51-2985-4700-9a4e-a5f0a210fd3e")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR016"
 			(at 59.69 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -29952,7 +29952,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR019")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -30092,7 +30092,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa2e3d7f-a1a2-4fcb-9c82-ced89a3691ea")
-		(property "Reference" "C27"
+		(property "Reference" "C16"
 			(at 190.246 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30200,7 +30200,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "C27")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -30217,7 +30217,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb37d528-9997-4207-998d-946c8736e397")
-		(property "Reference" "D3"
+		(property "Reference" "D1"
 			(at 54.356 126.746 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30326,7 +30326,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D3")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -30344,7 +30344,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbeea05a-9ef3-4b67-9a74-d588ddc6be75")
-		(property "Reference" "D9"
+		(property "Reference" "D6"
 			(at 80.264 151.384 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30451,7 +30451,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "D9")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -30468,7 +30468,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe1b8f30-fc15-4d69-b2ac-2fe720c14a6e")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR056"
 			(at 212.09 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -30530,7 +30530,7 @@
 		(instances
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "#PWR065")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
