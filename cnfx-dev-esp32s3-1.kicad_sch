@@ -16062,7 +16062,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
 			(at 45.72 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -19029,7 +19029,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical"
 			(at 69.85 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -25763,7 +25763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
 			(at 19.05 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -25870,7 +25870,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
 			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -27221,7 +27221,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
 			(at 38.1 39.37 0)
 			(hide yes)
 			(show_name no)
