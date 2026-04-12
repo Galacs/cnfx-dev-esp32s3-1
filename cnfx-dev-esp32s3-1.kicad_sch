@@ -12005,16 +12005,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 123.19) (xy 245.11 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8128f22b-e305-4423-86b5-8d26ec4a9378")
-	)
-	(wire
-		(pts
 			(xy 252.73 133.35) (xy 245.11 133.35)
 		)
 		(stroke
@@ -14123,7 +14113,7 @@
 		)
 		(uuid "2d06e528-a25a-4838-bce0-d42aed47eb18")
 	)
-	(label "GPIO38"
+	(label "GPIO33"
 		(at 256.54 128.27 180)
 		(effects
 			(font
@@ -14373,7 +14363,7 @@
 		)
 		(uuid "7d853358-0301-45fe-b83a-9a082f909168")
 	)
-	(label "GPIO38"
+	(label "GPIO33"
 		(at 25.4 36.83 0)
 		(effects
 			(font
@@ -14572,16 +14562,6 @@
 			(justify left bottom)
 		)
 		(uuid "cb2f86c5-ff84-43da-b704-73c1a62a1658")
-	)
-	(label "GPIO38"
-		(at 256.54 123.19 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cbea821f-85e8-4efb-905f-a6733b837966")
 	)
 	(label "D+"
 		(at 266.7 69.85 180)
