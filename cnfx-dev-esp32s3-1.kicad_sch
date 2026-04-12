@@ -3661,6 +3661,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:Jumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Open"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, open"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_1"
+				(arc
+					(start -1.524 1.27)
+					(mid 0 1.778)
+					(end 1.524 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "LED:WS2812B"
 			(pin_names
 				(offset 0.254)
@@ -5944,6 +6110,18 @@
 		(uuid "1dc7e01a-2e5f-40d1-9ccd-ef325932ca57")
 	)
 	(rectangle
+		(start 58.42 21.59)
+		(end 88.9 50.8)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2191bd61-823a-4fd9-b9f7-7f18bd4960e3")
+	)
+	(rectangle
 		(start 15.24 148.59)
 		(end 72.39 194.31)
 		(stroke
@@ -6108,6 +6286,18 @@
 			)
 		)
 		(uuid "85d0d23e-ca43-4065-b250-0f094d8152a3")
+	)
+	(text "CAN address\nselection jumpers"
+		(exclude_from_sim no)
+		(at 74.422 46.228 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "ae4768e6-42bc-4db2-8df8-a916d62d99d3")
 	)
 	(junction
 		(at 194.31 43.18)
@@ -6344,6 +6534,12 @@
 		(uuid "a697affe-0ae2-4d22-aadf-61e7f39478a6")
 	)
 	(junction
+		(at 60.96 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9bec129-a907-4674-8b1c-9cc45c6f2982")
+	)
+	(junction
 		(at 232.41 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6366,6 +6562,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d2c5358f-22ab-43ce-80d6-757ce65d7271")
+	)
+	(junction
+		(at 60.96 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3e4dc21-99c5-47f2-8a28-785f1731026f")
 	)
 	(junction
 		(at 66.04 74.93)
@@ -6805,6 +7007,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 27.94) (xy 73.66 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "270e0ee8-7a78-43a1-9e39-91d291a213f5")
+	)
+	(wire
+		(pts
 			(xy 129.54 182.88) (xy 138.43 182.88)
 		)
 		(stroke
@@ -6892,6 +7104,16 @@
 			(type default)
 		)
 		(uuid "30de6603-8f6b-4edd-bd36-235b547527d6")
+	)
+	(wire
+		(pts
+			(xy 81.28 34.29) (xy 73.66 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "319384e7-e989-46dd-b88d-6684633a2787")
 	)
 	(wire
 		(pts
@@ -7075,6 +7297,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 40.64) (xy 63.5 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4af86d60-d35e-4df4-afbb-61a5c2352536")
+	)
+	(wire
+		(pts
 			(xy 116.84 182.88) (xy 116.84 187.96)
 		)
 		(stroke
@@ -7235,6 +7467,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 34.29) (xy 60.96 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f2e3a6c-4ba7-430e-b021-ee1e59cf4d28")
+	)
+	(wire
+		(pts
 			(xy 55.88 158.75) (xy 55.88 160.02)
 		)
 		(stroke
@@ -7255,6 +7497,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 34.29) (xy 60.96 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62b89dd4-1d8e-4133-a6d8-aa664057b22d")
+	)
+	(wire
+		(pts
 			(xy 24.13 137.16) (xy 24.13 140.97)
 		)
 		(stroke
@@ -7272,6 +7524,16 @@
 			(type default)
 		)
 		(uuid "68090cd7-036b-45ac-af9a-e2c22f4a698d")
+	)
+	(wire
+		(pts
+			(xy 81.28 40.64) (xy 73.66 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a328f49-20b5-48c3-a7c6-e81a58a6208b")
 	)
 	(wire
 		(pts
@@ -7592,6 +7854,16 @@
 			(type default)
 		)
 		(uuid "88502be8-b9d3-4b27-9218-401ca97d952f")
+	)
+	(wire
+		(pts
+			(xy 63.5 27.94) (xy 60.96 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8900fa9e-5405-4d6b-a635-34fb89e95d7a")
 	)
 	(wire
 		(pts
@@ -7925,6 +8197,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 43.18) (xy 60.96 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab4be8c2-ae9a-449a-aad8-3077b18d5aaf")
+	)
+	(wire
+		(pts
 			(xy 101.6 189.23) (xy 101.6 190.5)
 		)
 		(stroke
@@ -8252,6 +8534,16 @@
 			(type default)
 		)
 		(uuid "cbf7b977-d7d7-4a4e-8964-8f87538c7929")
+	)
+	(wire
+		(pts
+			(xy 60.96 27.94) (xy 60.96 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6a71a7a-f614-45d1-bb91-bfec2583f139")
 	)
 	(wire
 		(pts
@@ -8623,6 +8915,16 @@
 		)
 		(uuid "2d06e528-a25a-4838-bce0-d42aed47eb18")
 	)
+	(label "ADDR2"
+		(at 81.28 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "41da77d4-fb71-4c3d-88d1-d02f4ae96710")
+	)
 	(label "U0RXD"
 		(at 246.38 64.77 0)
 		(effects
@@ -8632,6 +8934,16 @@
 			(justify left bottom)
 		)
 		(uuid "5cd74bc2-1dcf-4f89-985b-8660595ba160")
+	)
+	(label "ADDR0"
+		(at 81.28 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5ff3e206-b1fc-4af5-8c60-2fd9da4ff6d6")
 	)
 	(label "U0TXD"
 		(at 246.38 62.23 0)
@@ -8732,6 +9044,16 @@
 			(justify left bottom)
 		)
 		(uuid "ac33ffe0-ff31-4f3f-ad0a-2a777d2a98bf")
+	)
+	(label "ADDR1"
+		(at 81.28 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b0533fbb-a27c-4838-a26f-edd42b10efeb")
 	)
 	(label "RF_ANT"
 		(at 139.7 40.64 0)
@@ -9505,6 +9827,84 @@
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "091d933d-90d3-432f-aebb-b9a782e481ea")
+		(property "Reference" "#PWR050"
+			(at 60.96 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 60.96 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 60.96 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4fe893eb-5837-428b-984e-a67e708fc035")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -12659,6 +13059,86 @@
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 68.58 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51886f2e-2512-413c-8282-5a5e2003684a")
+		(property "Reference" "JP4"
+			(at 68.58 37.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 68.58 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a49ed806-bbd7-4522-bba0-80acd14e3bb5")
+		)
+		(pin "1"
+			(uuid "96b1fa68-3e6c-4d6b-8f10-b477883ac4d4")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "JP4")
 					(unit 1)
 				)
 			)
@@ -16913,6 +17393,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 68.58 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a7504eb5-da11-47d9-948d-bc030e49a9a0")
+		(property "Reference" "JP2"
+			(at 68.58 24.384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 68.58 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 68.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 68.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d6b385b1-e2c6-4ca8-8822-1c30bec5be9b")
+		)
+		(pin "1"
+			(uuid "0dae156b-4e50-40c9-b2ea-78cf3b68a7fa")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 232.41 55.88 0)
 		(unit 1)
@@ -20365,6 +20925,86 @@
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
 					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 68.58 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff695f6c-b6a5-447c-9fe3-8bc569bb914b")
+		(property "Reference" "JP3"
+			(at 68.58 30.734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 68.58 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 68.58 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 68.58 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3275d88b-d8e9-49ad-98b0-ec6b3ae1f269")
+		)
+		(pin "1"
+			(uuid "7d68d4a7-7ea4-4c2c-a41d-7d8cc4546396")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "JP3")
 					(unit 1)
 				)
 			)
