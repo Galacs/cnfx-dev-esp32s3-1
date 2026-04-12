@@ -6568,6 +6568,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -7428,8 +7618,8 @@
 		(uuid "3e604032-882e-4de2-b1a6-2c914eee8d8e")
 	)
 	(rectangle
-		(start 109.22 213.36)
-		(end 139.7 250.19)
+		(start 133.35 207.01)
+		(end 163.83 255.27)
 		(stroke
 			(width 0)
 			(type dash)
@@ -7586,7 +7776,7 @@
 	)
 	(text "Buttons"
 		(exclude_from_sim no)
-		(at 132.334 248.158 0)
+		(at 156.464 253.238 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -7739,7 +7929,7 @@
 		(uuid "2e63172f-5946-424a-b3ba-7f4efc91c491")
 	)
 	(junction
-		(at 113.03 233.68)
+		(at 137.16 238.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3944280b-9aea-4ed9-9c3f-1f346edda895")
@@ -7949,6 +8139,12 @@
 		(uuid "8ddb0f39-99be-499d-a491-3eed6b4d69b6")
 	)
 	(junction
+		(at 137.16 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ed67da9-159c-4ad2-9804-78ea157a0baa")
+	)
+	(junction
 		(at 91.44 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7985,13 +8181,13 @@
 		(uuid "9af81d2d-f41a-411a-a912-523be3930a69")
 	)
 	(junction
-		(at 113.03 238.76)
+		(at 137.16 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e46474b-9ef2-4257-9391-129cbebe73ea")
 	)
 	(junction
-		(at 113.03 228.6)
+		(at 137.16 233.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3c7fafb-a9d3-4cce-a8e4-ca42547e2052")
@@ -8027,7 +8223,7 @@
 		(uuid "c297fae1-d2da-4fff-bb7d-4bd726e42594")
 	)
 	(junction
-		(at 113.03 243.84)
+		(at 137.16 248.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c7bd1ed1-5ec4-4792-9c1d-62ed0369c2ff")
@@ -8063,7 +8259,7 @@
 		(uuid "e12c27ca-ad95-45fc-baf6-47ea4abf9843")
 	)
 	(junction
-		(at 113.03 223.52)
+		(at 137.16 228.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e208b89e-663c-44a8-8eae-87cf9b876664")
@@ -8291,6 +8487,16 @@
 			(type default)
 		)
 		(uuid "09f3fc4e-8cce-4b3d-a95e-8c14d6b1f2bb")
+	)
+	(wire
+		(pts
+			(xy 137.16 217.17) (xy 137.16 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b2e39c8-e447-485a-8b59-dfd2d6137127")
 	)
 	(wire
 		(pts
@@ -8644,7 +8850,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 238.76) (xy 134.62 238.76)
+			(xy 149.86 243.84) (xy 158.75 243.84)
 		)
 		(stroke
 			(width 0)
@@ -9034,7 +9240,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 238.76) (xy 113.03 243.84)
+			(xy 137.16 243.84) (xy 137.16 248.92)
 		)
 		(stroke
 			(width 0)
@@ -9104,13 +9310,23 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 228.6) (xy 134.62 228.6)
+			(xy 149.86 233.68) (xy 158.75 233.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "51289a34-dfe8-4564-8e19-bc0104ed1d61")
+	)
+	(wire
+		(pts
+			(xy 149.86 214.63) (xy 158.75 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52004810-cf7e-4f97-aad8-9490bf709cb9")
 	)
 	(wire
 		(pts
@@ -9454,6 +9670,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 212.09) (xy 137.16 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7175fa04-b952-49ff-b927-7d9c0e1aadbc")
+	)
+	(wire
+		(pts
 			(xy 29.21 90.17) (xy 29.21 88.9)
 		)
 		(stroke
@@ -9484,7 +9710,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 223.52) (xy 113.03 228.6)
+			(xy 137.16 228.6) (xy 137.16 233.68)
 		)
 		(stroke
 			(width 0)
@@ -9544,7 +9770,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 243.84) (xy 134.62 243.84)
+			(xy 149.86 248.92) (xy 158.75 248.92)
 		)
 		(stroke
 			(width 0)
@@ -9694,7 +9920,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 243.84) (xy 115.57 243.84)
+			(xy 137.16 248.92) (xy 139.7 248.92)
 		)
 		(stroke
 			(width 0)
@@ -9784,7 +10010,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 238.76) (xy 115.57 238.76)
+			(xy 137.16 243.84) (xy 139.7 243.84)
 		)
 		(stroke
 			(width 0)
@@ -9804,7 +10030,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 243.84) (xy 113.03 246.38)
+			(xy 137.16 248.92) (xy 137.16 251.46)
 		)
 		(stroke
 			(width 0)
@@ -9844,7 +10070,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 233.68) (xy 113.03 233.68)
+			(xy 139.7 238.76) (xy 137.16 238.76)
 		)
 		(stroke
 			(width 0)
@@ -9924,7 +10150,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 223.52) (xy 134.62 223.52)
+			(xy 149.86 228.6) (xy 158.75 228.6)
 		)
 		(stroke
 			(width 0)
@@ -9981,6 +10207,16 @@
 			(type default)
 		)
 		(uuid "93e3d49f-7ebf-4194-8af7-4ef241ad5be1")
+	)
+	(wire
+		(pts
+			(xy 139.7 217.17) (xy 137.16 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94eb3785-526b-43a8-8462-f7a1e299f22e")
 	)
 	(wire
 		(pts
@@ -10344,7 +10580,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 233.68) (xy 113.03 238.76)
+			(xy 137.16 238.76) (xy 137.16 243.84)
 		)
 		(stroke
 			(width 0)
@@ -10424,7 +10660,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 218.44) (xy 134.62 218.44)
+			(xy 149.86 223.52) (xy 158.75 223.52)
 		)
 		(stroke
 			(width 0)
@@ -10514,7 +10750,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 228.6) (xy 113.03 233.68)
+			(xy 137.16 233.68) (xy 137.16 238.76)
 		)
 		(stroke
 			(width 0)
@@ -10574,13 +10810,23 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 223.52) (xy 113.03 223.52)
+			(xy 139.7 228.6) (xy 137.16 228.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c5d38ba6-9edc-47e9-a522-02ee937af50a")
+	)
+	(wire
+		(pts
+			(xy 137.16 212.09) (xy 137.16 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c679d079-70c6-42a2-b008-190299a87c93")
 	)
 	(wire
 		(pts
@@ -10744,7 +10990,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 218.44) (xy 113.03 218.44)
+			(xy 139.7 223.52) (xy 137.16 223.52)
 		)
 		(stroke
 			(width 0)
@@ -10794,7 +11040,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 233.68) (xy 134.62 233.68)
+			(xy 149.86 238.76) (xy 158.75 238.76)
 		)
 		(stroke
 			(width 0)
@@ -10844,7 +11090,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 218.44) (xy 113.03 223.52)
+			(xy 137.16 223.52) (xy 137.16 228.6)
 		)
 		(stroke
 			(width 0)
@@ -10944,7 +11190,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 228.6) (xy 113.03 228.6)
+			(xy 139.7 233.68) (xy 137.16 233.68)
 		)
 		(stroke
 			(width 0)
@@ -11133,7 +11379,7 @@
 		(uuid "16278491-d3b2-4e64-9dbf-874b33059375")
 	)
 	(label "BTN_A"
-		(at 134.62 218.44 180)
+		(at 158.75 223.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11273,7 +11519,7 @@
 		(uuid "79dd0650-0b3f-420d-939f-cd18b01b3a59")
 	)
 	(label "BTN_C"
-		(at 134.62 228.6 180)
+		(at 158.75 233.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11293,7 +11539,7 @@
 		(uuid "826440d4-25fc-4c3b-bd35-e7c85f84d5e8")
 	)
 	(label "BTN_B"
-		(at 134.62 223.52 180)
+		(at 158.75 228.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11313,7 +11559,7 @@
 		(uuid "912443f5-236d-4451-bb1d-0bea77f54825")
 	)
 	(label "EMS"
-		(at 134.62 233.68 180)
+		(at 158.75 238.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11363,7 +11609,7 @@
 		(uuid "9f2409e7-b5de-4cc6-a9ff-096fa86f4ac8")
 	)
 	(label "CHIP_PU"
-		(at 134.62 243.84 180)
+		(at 158.75 248.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11443,7 +11689,7 @@
 		(uuid "db83679e-aa5b-4f49-ab95-a63018204a01")
 	)
 	(label "BOOT"
-		(at 134.62 238.76 180)
+		(at 158.75 243.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11461,6 +11707,16 @@
 			(justify left bottom)
 		)
 		(uuid "ea41e99c-4af3-4e7e-99fd-0cfea5cd4e3d")
+	)
+	(label "SW_A"
+		(at 158.75 214.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eaf61273-fbe0-4b45-89ff-319346e20449")
 	)
 	(label "RF_TRANS"
 		(at 149.86 50.8 0)
@@ -12805,7 +13061,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SW_DIP_SPSTx04_Slide_KingTek_DSHP04TS_W7.62mm_P1.27mm"
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx04_Slide_KingTek_DSHP04TS_W7.62mm_P1.27mm"
 			(at 125.73 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -13996,7 +14252,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 120.65 238.76 0)
+		(at 144.78 243.84 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -14007,7 +14263,7 @@
 		(dnp no)
 		(uuid "2b73a00b-365a-4e52-ae80-0f176c9f9d4b")
 		(property "Reference" "SW9"
-			(at 117.348 235.966 0)
+			(at 141.478 241.046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14017,7 +14273,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 120.65 233.68 0)
+			(at 144.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14028,7 +14284,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-40xx"
-			(at 120.65 233.68 0)
+			(at 144.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14039,7 +14295,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 233.68 0)
+			(at 144.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14050,7 +14306,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 238.76 0)
+			(at 144.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14061,7 +14317,7 @@
 			)
 		)
 		(property "Manufacturer" "OMRON"
-			(at 120.65 238.76 0)
+			(at 144.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14072,7 +14328,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "B3F-4055"
-			(at 120.65 238.76 0)
+			(at 144.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14083,7 +14339,7 @@
 			)
 		)
 		(property "Basic" "Z"
-			(at 120.65 238.76 0)
+			(at 144.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14094,7 +14350,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C84931"
-			(at 120.65 238.76 0)
+			(at 144.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14939,7 +15195,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 120.65 223.52 0)
+		(at 144.78 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14949,7 +15205,7 @@
 		(dnp no)
 		(uuid "2f988359-2f25-4bd7-804b-11706e5c28c2")
 		(property "Reference" "SW4"
-			(at 116.586 220.726 0)
+			(at 140.716 225.806 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14959,7 +15215,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 120.65 218.44 0)
+			(at 144.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14970,7 +15226,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 120.65 218.44 0)
+			(at 144.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14981,7 +15237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 218.44 0)
+			(at 144.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14992,7 +15248,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 223.52 0)
+			(at 144.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15003,7 +15259,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 120.65 223.52 0)
+			(at 144.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15014,7 +15270,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "B2B-XH-A(LF)(SN)"
-			(at 120.65 223.52 0)
+			(at 144.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15025,7 +15281,7 @@
 			)
 		)
 		(property "Basic" "Z"
-			(at 120.65 223.52 0)
+			(at 144.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15036,7 +15292,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C158012"
-			(at 120.65 223.52 0)
+			(at 144.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15056,6 +15312,83 @@
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
 					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 137.16 210.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35258fe1-f59b-40f8-b96c-203acfeaf8e2")
+		(property "Reference" "#PWR026"
+			(at 137.16 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 140.462 208.788 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 137.16 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "821c690b-c17d-4445-9b22-8378fbb14410")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -17766,7 +18099,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 120.65 233.68 0)
+		(at 144.78 238.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17776,7 +18109,7 @@
 		(dnp no)
 		(uuid "664576e1-3fc2-4d51-94dd-8263d9e37625")
 		(property "Reference" "SW2"
-			(at 116.586 230.886 0)
+			(at 140.716 235.966 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17786,7 +18119,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 120.65 228.6 0)
+			(at 144.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17797,7 +18130,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 120.65 228.6 0)
+			(at 144.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17808,7 +18141,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 228.6 0)
+			(at 144.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17819,7 +18152,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 233.68 0)
+			(at 144.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17830,7 +18163,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 120.65 233.68 0)
+			(at 144.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17841,7 +18174,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "B2B-XH-A(LF)(SN)"
-			(at 120.65 233.68 0)
+			(at 144.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17852,7 +18185,7 @@
 			)
 		)
 		(property "Basic" "Z"
-			(at 120.65 233.68 0)
+			(at 144.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17863,7 +18196,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C158012"
-			(at 120.65 233.68 0)
+			(at 144.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20479,6 +20812,134 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 144.78 214.63 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94d2658c-9616-402d-b7ce-58c504b3b6d2")
+		(property "Reference" "SW6"
+			(at 151.13 216.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 144.78 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
+			(at 144.78 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 144.78 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "X"
+			(at 144.78 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C431540"
+			(at 144.78 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SHOU HAN"
+			(at 144.78 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "MSK12C02"
+			(at 144.78 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e252e83-84a3-425c-b209-3730728d2dca")
+		)
+		(pin "2"
+			(uuid "ed16ac22-d8b5-4834-88ca-c8a7778a4007")
+		)
+		(pin "3"
+			(uuid "b84a552f-e9a0-4a24-aa95-fc6c8b6479a6")
+		)
+		(instances
+			(project "cnfx-dev-esp32s3-1"
+				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 34.29 90.17 0)
 		(unit 1)
@@ -22451,7 +22912,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 113.03 246.38 0)
+		(at 137.16 251.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22462,7 +22923,7 @@
 		(fields_autoplaced yes)
 		(uuid "ae9a91d3-fd19-4606-b99a-3bb5e4921ea2")
 		(property "Reference" "#PWR039"
-			(at 113.03 252.73 0)
+			(at 137.16 257.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22473,7 +22934,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 113.03 251.46 0)
+			(at 137.16 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22484,7 +22945,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 246.38 0)
+			(at 137.16 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22495,7 +22956,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 246.38 0)
+			(at 137.16 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22506,7 +22967,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 246.38 0)
+			(at 137.16 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22654,7 +23115,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 120.65 243.84 0)
+		(at 144.78 248.92 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -22665,7 +23126,7 @@
 		(dnp no)
 		(uuid "b1794fa0-5449-4894-9eb0-ed4274d55f42")
 		(property "Reference" "SW10"
-			(at 117.348 241.046 0)
+			(at 141.478 246.126 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22675,7 +23136,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 120.65 238.76 0)
+			(at 144.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22686,7 +23147,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-40xx"
-			(at 120.65 238.76 0)
+			(at 144.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22697,7 +23158,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 238.76 0)
+			(at 144.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22708,7 +23169,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 243.84 0)
+			(at 144.78 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22719,7 +23180,7 @@
 			)
 		)
 		(property "Manufacturer" "OMRON"
-			(at 120.65 243.84 0)
+			(at 144.78 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22730,7 +23191,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "B3F-4055"
-			(at 120.65 243.84 0)
+			(at 144.78 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22741,7 +23202,7 @@
 			)
 		)
 		(property "Basic" "Z"
-			(at 120.65 243.84 0)
+			(at 144.78 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22752,7 +23213,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C84931"
-			(at 120.65 243.84 0)
+			(at 144.78 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23136,7 +23597,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 120.65 218.44 0)
+		(at 144.78 223.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23146,7 +23607,7 @@
 		(dnp no)
 		(uuid "b6ca93aa-24e4-45d8-bf33-f64805a823ef")
 		(property "Reference" "SW5"
-			(at 116.586 215.646 0)
+			(at 140.716 220.726 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23156,7 +23617,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 120.65 213.36 0)
+			(at 144.78 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23167,7 +23628,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 120.65 213.36 0)
+			(at 144.78 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23178,7 +23639,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 213.36 0)
+			(at 144.78 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23189,7 +23650,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 218.44 0)
+			(at 144.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23200,7 +23661,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 120.65 218.44 0)
+			(at 144.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23211,7 +23672,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "B2B-XH-A(LF)(SN)"
-			(at 120.65 218.44 0)
+			(at 144.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23222,7 +23683,7 @@
 			)
 		)
 		(property "Basic" "Z"
-			(at 120.65 218.44 0)
+			(at 144.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23233,7 +23694,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C158012"
-			(at 120.65 218.44 0)
+			(at 144.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23981,7 +24442,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 120.65 228.6 0)
+		(at 144.78 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23991,7 +24452,7 @@
 		(dnp no)
 		(uuid "c6f48d25-6776-446a-ab85-8c342fc43ab1")
 		(property "Reference" "SW3"
-			(at 116.586 225.806 0)
+			(at 140.716 230.886 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24001,7 +24462,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 120.65 223.52 0)
+			(at 144.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24012,7 +24473,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 120.65 223.52 0)
+			(at 144.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24023,7 +24484,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 223.52 0)
+			(at 144.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24034,7 +24495,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 120.65 228.6 0)
+			(at 144.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24045,7 +24506,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 120.65 228.6 0)
+			(at 144.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24056,7 +24517,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "B2B-XH-A(LF)(SN)"
-			(at 120.65 228.6 0)
+			(at 144.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24067,7 +24528,7 @@
 			)
 		)
 		(property "Basic" "Z"
-			(at 120.65 228.6 0)
+			(at 144.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24078,7 +24539,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C158012"
-			(at 120.65 228.6 0)
+			(at 144.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
