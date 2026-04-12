@@ -416,7 +416,7 @@
         "uuid": "cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
       }
     ],
-    "used_designators": "U5,TP6,C32,C34,#PWR68-69,#PWR72,#PWR74-75",
+    "used_designators": "J2,#FLG9,U5,R3-4,TP6,D3-6,C32,C34,#PWR9,#PWR11,#PWR15-16,#PWR18,#PWR20,#PWR68-69,#PWR72,#PWR74-75",
     "variants": []
   },
   "sheets": [
