@@ -9389,12 +9389,6 @@
 		(uuid "26f865e5-2be9-41c7-b6fe-0edfbd1c0066")
 	)
 	(junction
-		(at 146.05 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "282ec4d5-0f1a-462e-a6cf-1c0ec3fe31bd")
-	)
-	(junction
 		(at 111.76 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10984,7 +10978,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 156.21) (xy 146.05 156.21)
+			(xy 142.24 156.21) (xy 151.13 156.21)
 		)
 		(stroke
 			(width 0)
@@ -12891,16 +12885,6 @@
 			(type default)
 		)
 		(uuid "b95e3366-b7a1-496e-addc-6e74b76a526e")
-	)
-	(wire
-		(pts
-			(xy 146.05 156.21) (xy 151.13 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9990272-49f9-47c6-a55f-adcc62ef6904")
 	)
 	(wire
 		(pts
@@ -27288,85 +27272,6 @@
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 146.05 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b25cbd25-3718-4d10-889c-465ccc39d916")
-		(property "Reference" "TP5"
-			(at 144.018 150.876 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 148.59 154.1779 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 151.13 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 146.05 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aeb256b5-c7ca-4d09-8466-fe2b7fffd5b4")
-		)
-		(instances
-			(project "cnfx-dev-esp32s3-1"
-				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "TP5")
 					(unit 1)
 				)
 			)
