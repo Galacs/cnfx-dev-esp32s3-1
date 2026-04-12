@@ -3546,6 +3546,123 @@
 			)
 		)
 	)
+	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
+		(layer "F.Cu")
+		(uuid "24780254-8f1d-4225-90e8-cb8cf76cc470")
+		(at 37.025 87.275)
+		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
+		(tags "fiducial")
+		(property "Reference" "FID1"
+			(at 0 -1.95 0)
+			(layer "F.SilkS")
+			(uuid "1a5fc27b-c4cc-4d1b-9fd3-30bdf86beef4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 1.95 0)
+			(layer "F.Fab")
+			(uuid "ec535e40-31b0-41fa-902f-c29d7d77b75b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ea1e8c0-0460-4052-b4b3-d2be0c8a50a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f103c505-69f7-47c0-8fa8-2af64fac7940")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "fiducial"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4a757492-bb2e-4492-9c1f-b4730f5a3bce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/fd3a11db-cf9b-4741-9cfc-4ef9c869a35c")
+		(sheetname "/")
+		(sheetfile "cnfx-dev-esp32s3-1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 1.25 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "05d14114-0472-4081-b069-de334c32d0c6")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "5e2e837b-b25b-4ea4-a5a9-1d7f7a0e31d5")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "44cefb6b-bd17-4700-813e-044f6aacf1b3")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(clearance 0.6)
+			(uuid "e33b0e6d-d338-4b39-8726-7a61e2179bc3")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 		(layer "F.Cu")
 		(uuid "2709ff5f-1c4a-4d6f-8a74-e290c2369c5b")
@@ -8171,6 +8288,140 @@
 				)
 			)
 			(uuid "e54b9ed6-3420-448e-96d4-49226fff4da7")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:ToolingHole_1.152mm"
+		(layer "F.Cu")
+		(uuid "536af800-e872-46ae-8cba-943bf2353799")
+		(at 40.025 86.725)
+		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
+		(tags "mounting")
+		(property "Reference" "H5"
+			(at 0 -1.5 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6e2b4f8e-8a07-46d4-bbe2-2ebf66c684f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 1.6 0)
+			(layer "F.Fab")
+			(uuid "d4d8f706-8961-4cba-b7ea-14f7eb7d12de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd3fda63-6674-4b6b-8387-13ce67416637")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fc342f6-a047-4ae7-900e-e2512f490612")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(path "/b602021a-de0b-4b3d-90ef-0effe54ad9a9")
+		(sheetname "/")
+		(sheetfile "cnfx-dev-esp32s3-1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0.7 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "27946cad-5eaa-4639-913d-4c89cd871492")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3b3ba503-c06b-4ff7-9c67-9336886f1cd3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 1.152 1.152)
+			(drill 1.152)
+			(layers "*.Cu" "*.Mask")
+			(solder_mask_margin 0.074)
+			(uuid "d7255361-692f-4dc9-a8c4-e9f0883a47d2")
+		)
+		(zone
+			(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(uuid "216fe893-49ec-40f5-a34b-10f34b0adfbe")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias allowed)
+				(pads allowed)
+				(copperpour not_allowed)
+				(footprints not_allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 40.725 86.725) (xy 40.704659 86.557479) (xy 40.644819 86.399694) (xy 40.548958 86.260814) (xy 40.422645 86.148911)
+					(xy 40.273223 86.070489) (xy 40.109376 86.030104) (xy 39.940624 86.030104) (xy 39.776777 86.070489)
+					(xy 39.627355 86.148911) (xy 39.501042 86.260814) (xy 39.405181 86.399694) (xy 39.345341 86.557479)
+					(xy 39.325 86.725) (xy 39.345341 86.892521) (xy 39.405181 87.050306) (xy 39.501042 87.189186) (xy 39.627355 87.301089)
+					(xy 39.776777 87.379511) (xy 39.940624 87.419896) (xy 40.109376 87.419896) (xy 40.273223 87.379511)
+					(xy 40.422645 87.301089) (xy 40.548958 87.189186) (xy 40.644819 87.050306) (xy 40.704659 86.892521)
+				)
+			)
 		)
 		(embedded_fonts no)
 	)
@@ -13068,6 +13319,140 @@
 			)
 		)
 	)
+	(footprint "MountingHole:ToolingHole_1.152mm"
+		(layer "F.Cu")
+		(uuid "786595fd-f31f-4af9-a8b8-e7452e35c3b3")
+		(at 40.025 89.175)
+		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
+		(tags "mounting")
+		(property "Reference" "H6"
+			(at 0 -1.5 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "344a0f16-6b6c-4cfe-a995-41dd155a0e00")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 1.6 0)
+			(layer "F.Fab")
+			(uuid "527be0bd-9928-4f0f-8cae-0887f5e090b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97d2bdee-b4e8-44e7-bccf-5024baaa7c4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e777a406-351d-49e6-b7e1-d1182f6fb8fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(path "/f925ee0b-369c-4c1e-a366-a861b68b990f")
+		(sheetname "/")
+		(sheetfile "cnfx-dev-esp32s3-1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0.7 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ffacf8d7-6317-4054-9b55-4ea37edda300")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7548b42f-786f-4caa-9853-ff7bb0057ad7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 1.152 1.152)
+			(drill 1.152)
+			(layers "*.Cu" "*.Mask")
+			(solder_mask_margin 0.074)
+			(uuid "fd9a5963-e2cd-4570-98c4-d3fb0d57d20b")
+		)
+		(zone
+			(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(uuid "49143e37-09fa-4993-a53c-0fadda60fd04")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias allowed)
+				(pads allowed)
+				(copperpour not_allowed)
+				(footprints not_allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 40.725 89.175) (xy 40.704659 89.007479) (xy 40.644819 88.849694) (xy 40.548958 88.710814) (xy 40.422645 88.598911)
+					(xy 40.273223 88.520489) (xy 40.109376 88.480104) (xy 39.940624 88.480104) (xy 39.776777 88.520489)
+					(xy 39.627355 88.598911) (xy 39.501042 88.710814) (xy 39.405181 88.849694) (xy 39.345341 89.007479)
+					(xy 39.325 89.175) (xy 39.345341 89.342521) (xy 39.405181 89.500306) (xy 39.501042 89.639186) (xy 39.627355 89.751089)
+					(xy 39.776777 89.829511) (xy 39.940624 89.869896) (xy 40.109376 89.869896) (xy 40.273223 89.829511)
+					(xy 40.422645 89.751089) (xy 40.548958 89.639186) (xy 40.644819 89.500306) (xy 40.704659 89.342521)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7928b101-f95b-44bf-9899-71a1bbf0e541")
@@ -16447,6 +16832,123 @@
 			)
 		)
 	)
+	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
+		(layer "F.Cu")
+		(uuid "933c6f66-50b6-45a2-8232-2229b13e08bf")
+		(at 37.025 94.375)
+		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
+		(tags "fiducial")
+		(property "Reference" "FID3"
+			(at 0 -1.95 0)
+			(layer "F.SilkS")
+			(uuid "11ed356f-345d-498e-a448-a3fb6fd024ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 1.95 0)
+			(layer "F.Fab")
+			(uuid "c4009bd2-c4be-4e16-b167-1c324adf1a22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dd5a988-0da6-4f7c-857f-36b2442d40ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75428382-2335-48cb-8e11-73d8bd73696a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "fiducial"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "57ce8794-80f7-4ca1-b900-4f854d305668")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/9522ca93-6b17-4b15-9ad3-e9aa34c717f2")
+		(sheetname "/")
+		(sheetfile "cnfx-dev-esp32s3-1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 1.25 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a338a70f-5110-4147-a43d-e1efa52425e6")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "17c08ece-b9d7-4b25-8a2e-a97de5e87d7e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "cb0db870-4166-4716-9546-57bfce96495c")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(clearance 0.6)
+			(uuid "e8c8f2e6-2991-49d0-ba39-8ff0359c9dc1")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "94ca18e4-2e3b-4c52-a2ff-fe3a00b6a63b")
@@ -16908,6 +17410,140 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "MountingHole:ToolingHole_1.152mm"
+		(layer "F.Cu")
+		(uuid "97917de1-b228-4cef-a39d-12bd0feb37a3")
+		(at 40.025 91.625)
+		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
+		(tags "mounting")
+		(property "Reference" "H7"
+			(at 0 -1.5 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "722c7512-e669-449b-b06c-adc33243f235")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 1.6 0)
+			(layer "F.Fab")
+			(uuid "9eed35c4-0c96-43b2-99bf-f339a1aa7311")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8f3341a-1754-49cf-9c92-93655f727506")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c28b8bc7-6f13-4abe-98b0-1ec088229504")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(path "/10bef38d-924c-4350-8277-b614b4416cce")
+		(sheetname "/")
+		(sheetfile "cnfx-dev-esp32s3-1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0.7 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "f273caf4-6a29-49b3-a924-436bdab95bb4")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "71a84609-82ea-4330-8141-fe66212e280f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 1.152 1.152)
+			(drill 1.152)
+			(layers "*.Cu" "*.Mask")
+			(solder_mask_margin 0.074)
+			(uuid "aaf9a50b-ecf9-4c3b-8811-2786deba966c")
+		)
+		(zone
+			(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(uuid "4d24bf7d-e9ca-47f2-a0c1-fc0cf0978c1a")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias allowed)
+				(pads allowed)
+				(copperpour not_allowed)
+				(footprints not_allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 40.725 91.625) (xy 40.704659 91.457479) (xy 40.644819 91.299694) (xy 40.548958 91.160814) (xy 40.422645 91.048911)
+					(xy 40.273223 90.970489) (xy 40.109376 90.930104) (xy 39.940624 90.930104) (xy 39.776777 90.970489)
+					(xy 39.627355 91.048911) (xy 39.501042 91.160814) (xy 39.405181 91.299694) (xy 39.345341 91.457479)
+					(xy 39.325 91.625) (xy 39.345341 91.792521) (xy 39.405181 91.950306) (xy 39.501042 92.089186) (xy 39.627355 92.201089)
+					(xy 39.776777 92.279511) (xy 39.940624 92.319896) (xy 40.109376 92.319896) (xy 40.273223 92.279511)
+					(xy 40.422645 92.201089) (xy 40.548958 92.089186) (xy 40.644819 91.950306) (xy 40.704659 91.792521)
+				)
+			)
+		)
+		(embedded_fonts no)
 	)
 	(footprint "GLCS:Diode_DFN1006"
 		(layer "F.Cu")
@@ -18299,6 +18935,123 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
+		(layer "F.Cu")
+		(uuid "a8ba5045-2bc4-4b7c-90e9-5a17c5c5dc5b")
+		(at 37.025 90.825)
+		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
+		(tags "fiducial")
+		(property "Reference" "FID2"
+			(at 0 -1.95 0)
+			(layer "F.SilkS")
+			(uuid "b75dffce-d2e7-4d47-9196-9386eefa1c52")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 1.95 0)
+			(layer "F.Fab")
+			(uuid "9daf2171-8f74-4c43-b9a5-69c1e6a1f376")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3f7da41-c8e7-4b4c-b951-a2a4cae79a24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c832701-4547-486b-a7ab-650afa49b850")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "fiducial"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "229f5ec6-b30d-4821-b4f7-871c4a3e81e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/f74fa156-28d7-46fa-a392-8e0c3782bb9a")
+		(sheetname "/")
+		(sheetfile "cnfx-dev-esp32s3-1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 1.25 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ba045a0a-025a-49e2-aff8-3ee6c40c61a7")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "68de781e-5fd9-4464-b22f-5f030a6a38ac")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9374b5e1-e34c-4f7b-9471-99dfff7f857d")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(clearance 0.6)
+			(uuid "fc94cbed-d4a2-4849-b266-6775c4fabca8")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")

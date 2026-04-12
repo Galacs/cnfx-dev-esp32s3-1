@@ -806,7 +806,7 @@
         "uuid": "cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
       }
     ],
-    "used_designators": "H1-4,#PWR130,SW2-7,SW9-11",
+    "used_designators": "FID1-3,H1-7,#PWR130,SW2-7,SW9-11",
     "variants": []
   },
   "sheets": [
