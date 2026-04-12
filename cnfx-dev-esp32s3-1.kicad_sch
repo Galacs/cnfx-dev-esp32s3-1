@@ -9983,6 +9983,10 @@
 		(at 245.11 113.03)
 		(uuid "ee2ce4b2-dd53-4cdb-8c52-d16eb8c93c73")
 	)
+	(no_connect
+		(at 179.07 100.33)
+		(uuid "f2989ba8-4d52-4315-a48e-0da019c3207f")
+	)
 	(wire
 		(pts
 			(xy 166.37 69.85) (xy 162.56 69.85)
@@ -10112,6 +10116,16 @@
 			(type default)
 		)
 		(uuid "07c7056a-04f8-4457-a350-81456b48f777")
+	)
+	(wire
+		(pts
+			(xy 127 132.08) (xy 134.62 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08709f47-75c7-47f5-8176-717258631d3c")
 	)
 	(wire
 		(pts
@@ -11122,26 +11136,6 @@
 			(type default)
 		)
 		(uuid "4c74bba0-f2cd-4631-a9c9-84ac49079a43")
-	)
-	(wire
-		(pts
-			(xy 170.18 100.33) (xy 179.07 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d7ca8dd-6947-4f5e-a6af-0a3a0435b1d5")
-	)
-	(wire
-		(pts
-			(xy 134.62 129.54) (xy 127 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4da7ae7e-87de-42fd-b16d-69aeed3749a5")
 	)
 	(wire
 		(pts
@@ -12405,6 +12399,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 123.19) (xy 245.11 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "957be869-9c39-4b44-b01c-b85168871915")
+	)
+	(wire
+		(pts
 			(xy 256.54 87.63) (xy 245.11 87.63)
 		)
 		(stroke
@@ -12522,16 +12526,6 @@
 			(type default)
 		)
 		(uuid "9f4613b1-3795-4148-b925-a3f5d47aceae")
-	)
-	(wire
-		(pts
-			(xy 134.62 132.08) (xy 127 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f9344d2-9eaa-4f6e-ab85-4734070009be")
 	)
 	(wire
 		(pts
@@ -13065,6 +13059,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 134.62) (xy 134.62 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf4f49c8-f126-4d19-a46d-166a4daee105")
+	)
+	(wire
+		(pts
 			(xy 95.25 172.72) (xy 95.25 177.8)
 		)
 		(stroke
@@ -13072,6 +13076,16 @@
 			(type default)
 		)
 		(uuid "bf52919b-e0c3-44c6-b24d-491be26f9913")
+	)
+	(wire
+		(pts
+			(xy 127 129.54) (xy 134.62 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0ebb40c-6aa1-48d5-9ac3-8836a0d75ca7")
 	)
 	(wire
 		(pts
@@ -13312,16 +13326,6 @@
 			(type default)
 		)
 		(uuid "cf148908-964f-47c4-9193-8ed212609602")
-	)
-	(wire
-		(pts
-			(xy 134.62 134.62) (xy 127 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfbf5d32-2260-4222-80b3-e088b8441055")
 	)
 	(wire
 		(pts
@@ -14093,6 +14097,26 @@
 		)
 		(uuid "202a704c-ba6e-465b-bd88-4337d897685d")
 	)
+	(label "GPIO38"
+		(at 134.62 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "23e4822e-4557-4f37-9782-a605f104fb3a")
+	)
+	(label "GPIO39"
+		(at 134.62 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25cd1a15-ce94-4808-9a17-c3cf8daae42f")
+	)
 	(label "BUZZER"
 		(at 86.36 48.26 0)
 		(effects
@@ -14123,16 +14147,6 @@
 		)
 		(uuid "2e72795d-fc6b-42d3-befa-ba3b56218239")
 	)
-	(label "GPIO42"
-		(at 134.62 134.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "30a9fbdb-b75a-48e2-9c5b-5b17eaca66e9")
-	)
 	(label "Vsense_5V"
 		(at 125.73 175.26 0)
 		(effects
@@ -14153,16 +14167,6 @@
 		)
 		(uuid "3ce93df3-8422-45e7-a7fe-63027001c38b")
 	)
-	(label "GPIO41"
-		(at 134.62 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3f143621-6974-4e99-a2d2-cb7aebd61698")
-	)
 	(label "ADDR2"
 		(at 161.29 134.62 180)
 		(effects
@@ -14172,6 +14176,16 @@
 			(justify right bottom)
 		)
 		(uuid "41da77d4-fb71-4c3d-88d1-d02f4ae96710")
+	)
+	(label "GPIO41"
+		(at 134.62 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "492908e5-1254-4b3b-8001-3a8b97d4c81f")
 	)
 	(label "D-"
 		(at 266.7 72.39 180)
@@ -14233,16 +14247,6 @@
 		)
 		(uuid "615437b6-2259-4aa4-b161-67a2515981dc")
 	)
-	(label "GPIO39"
-		(at 134.62 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "626b8cc2-0184-4c15-9ea9-9bf4cc4c4061")
-	)
 	(label "BUZZER"
 		(at 256.54 115.57 180)
 		(effects
@@ -14303,16 +14307,6 @@
 		)
 		(uuid "73822549-70b4-4d05-a440-cd8d3234bc7f")
 	)
-	(label "GPIO42"
-		(at 170.18 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "74e8b315-f745-41d1-b971-7c37ce35f0f8")
-	)
 	(label "ADDR1"
 		(at 256.54 92.71 180)
 		(effects
@@ -14352,16 +14346,6 @@
 			(justify right bottom)
 		)
 		(uuid "7a42566b-f884-482b-b523-931794e06b85")
-	)
-	(label "GPIO40"
-		(at 134.62 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7d853358-0301-45fe-b83a-9a082f909168")
 	)
 	(label "GPIO33"
 		(at 25.4 36.83 0)
@@ -14493,6 +14477,16 @@
 		)
 		(uuid "ab1440a2-49f3-483a-8cfb-5dcde7ad6e8c")
 	)
+	(label "GPIO38"
+		(at 256.54 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "abec3982-1b79-492c-a76c-7181ef069096")
+	)
 	(label "XTAL_N"
 		(at 170.18 82.55 0)
 		(effects
@@ -14532,6 +14526,16 @@
 			(justify left bottom)
 		)
 		(uuid "bfd1848c-c3fd-441d-994a-5c7b40d14d2f")
+	)
+	(label "GPIO40"
+		(at 134.62 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c3284021-c0dd-4666-97e2-096938131462")
 	)
 	(label "GPIO47"
 		(at 25.4 39.37 0)
