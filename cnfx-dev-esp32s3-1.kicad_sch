@@ -9467,12 +9467,6 @@
 		(uuid "45aa2444-4d70-4ac8-ab03-b88d171921f3")
 	)
 	(junction
-		(at 72.39 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "45b54e84-282c-4cf9-9cbe-c108abeaab20")
-	)
-	(junction
 		(at 172.72 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9747,12 +9741,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3c7fafb-a9d3-4cce-a8e4-ca42547e2052")
-	)
-	(junction
-		(at 54.61 176.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a697affe-0ae2-4d22-aadf-61e7f39478a6")
 	)
 	(junction
 		(at 232.41 44.45)
@@ -10282,7 +10270,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 176.53) (xy 54.61 177.8)
+			(xy 54.61 173.99) (xy 54.61 177.8)
 		)
 		(stroke
 			(width 0)
@@ -11902,16 +11890,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 173.99) (xy 54.61 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7dc1cb0e-0155-493c-ace1-c7da3d88ba74")
-	)
-	(wire
-		(pts
 			(xy 186.69 35.56) (xy 186.69 36.83)
 		)
 		(stroke
@@ -11949,16 +11927,6 @@
 			(type default)
 		)
 		(uuid "7f577505-edb3-4101-8e50-7f6959ea506c")
-	)
-	(wire
-		(pts
-			(xy 72.39 153.67) (xy 74.93 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fa3804b-d554-431e-8a57-82a35f436324")
 	)
 	(wire
 		(pts
@@ -13742,7 +13710,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 153.67) (xy 72.39 153.67)
+			(xy 66.04 153.67) (xy 74.93 153.67)
 		)
 		(stroke
 			(width 0)
@@ -29173,129 +29141,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 72.39 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d0b12375-79e6-4bad-9694-af0cc577bab5")
-		(property "Reference" "TP2"
-			(at 70.104 148.336 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 74.93 151.6379 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GLCS:TestPoint_Keystone_5015_Micro_Mini"
-			(at 77.47 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 72.39 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Basic" "X"
-			(at 72.39 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2906768"
-			(at 72.39 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone"
-			(at 72.39 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "5015"
-			(at 72.39 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b52bfcb-b969-4a95-80fe-f5abddfa0578")
-		)
-		(instances
-			(project "cnfx-dev-esp32s3-1"
-				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 78.74 120.65 0)
 		(mirror y)
@@ -31106,129 +30951,6 @@
 			(project "cnfx-dev-esp32s3-1"
 				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
 					(reference "H6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 54.61 176.53 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f9c73302-d8f8-4f90-ad69-6c5f6322acf5")
-		(property "Reference" "TP1"
-			(at 55.626 178.562 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 56.6421 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GLCS:TestPoint_Keystone_5015_Micro_Mini"
-			(at 54.61 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 54.61 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Basic" "X"
-			(at 54.61 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2906768"
-			(at 54.61 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone"
-			(at 54.61 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "5015"
-			(at 54.61 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7fd71e04-7b83-40f7-836a-42e447127084")
-		)
-		(instances
-			(project "cnfx-dev-esp32s3-1"
-				(path "/cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
-					(reference "TP1")
 					(unit 1)
 				)
 			)
