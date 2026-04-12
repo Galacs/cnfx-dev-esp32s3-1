@@ -555,7 +555,7 @@
       {
         "name": "PWR",
         "pcb_color": "rgb(255, 3, 17)",
-        "priority": 5,
+        "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
@@ -569,7 +569,7 @@
       {
         "name": "UART",
         "pcb_color": "rgb(22, 5, 255)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
@@ -578,6 +578,13 @@
         "diff_pair_width": 0.3,
         "name": "USB",
         "pcb_color": "rgb(34, 255, 22)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "XTAL",
+        "pcb_color": "rgb(255, 0, 255)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
@@ -616,6 +623,10 @@
       {
         "netclass": "RF",
         "pattern": "/RF*"
+      },
+      {
+        "netclass": "XTAL",
+        "pattern": "/XTAL*"
       }
     ]
   },
@@ -795,7 +806,7 @@
         "uuid": "cab70aab-baa3-40b3-8963-1bb76c7bcbd6"
       }
     ],
-    "used_designators": "JP1-4,Q1,Q3,#PWR1-81,#PWR94-96,Y1,C1-35,TP1-7,R1-19,R21,R24,R27-35,D1-10,D15-16,U1-5,#FLG1-5,#FLG9,J1-10,L1-6,AE1,SW1-10,BZ1",
+    "used_designators": "SW2-7,SW9-11",
     "variants": []
   },
   "sheets": [
