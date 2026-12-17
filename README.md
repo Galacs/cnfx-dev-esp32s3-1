@@ -13,11 +13,13 @@ Dev esp32s3 based main board for the cnfx series
 
 ## Top preview
 
-<img width="1095" height="854" alt="image" src="https://github.com/user-attachments/assets/8796b0a1-41a9-4a05-bac7-73d39ae0dc8a" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="1304" height="867" alt="image" src="https://github.com/user-attachments/assets/8140622a-873e-4739-898e-3253af279e5f" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
 
 ## Pin definitions
 
