@@ -1,5 +1,7 @@
 # CNFX Dev ESP32S3 1
 
+*2026-04-12 - 2026-04-13*
+
 Dev esp32s3 based main board for the cnfx series
 
 ## IC List
@@ -10,6 +12,10 @@ Dev esp32s3 based main board for the cnfx series
 - WS2812B (RGB addressable led)
 - TPS259472 (+5V input efuse)
 - MLT-5020 (buzzer)
+
+## Related repositories
+
+- [Valrobotik/cnfx-can](https://github.com/Valrobotik/cnfx-can) (shared CNFX CAN library)
 
 ## Top preview
 
